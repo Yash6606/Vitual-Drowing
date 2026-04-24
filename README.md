@@ -12,8 +12,18 @@ A practical learning project to understand **MediaPipe** and **hand tracking**. 
 *   **👯 Multi-Hand Support**: Use both hands simultaneously to interact with the UI or draw!
 *   **🚀 Modern Stack**: Uses the latest MediaPipe Tasks API, ensuring full compatibility with Python 3.10 to Python 3.14+!
 
-## 🛠️ Installation & Setup
+## 🎛️ Feature Access Guide
+| Feature | How to Access |
+|---------|--------------|
+| **Real-time Hand Tracking** | Automatic - just point your hand at the camera |
+| **Change Brush Color** | Click color buttons in the top toolbar by pinching your index & thumb |
+| **Neon Glow Brushes** | Select brush style from the toolbar buttons |
+| **Smart Shape Recognition** | Select "AutoShape" tool → draw rough shape → release pinch to snap to perfect geometry |
+| **Undo Last Stroke** | Hover over "Undo" button in toolbar and pinch |
+| **Export Canvas** | Click "Save" button in toolbar to export to `exports/` folder |
+| **Multi-Hand Support** | Use both hands simultaneously - each can draw or interact with UI independently |
 
+## 🛠️ Installation & Setup
 1. **Clone the repository:**
    ```bash
    git clone https://github.com/yourusername/virtual-drawing-board.git
